@@ -1,0 +1,34 @@
+# OS-specific
+.DS_Store
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go cache & dependencies
+/vendor/
+/bin/
+/dist/
+*.log
+
+# Module/Workspace local
+go.work.sum
+
+# Data / checkpoints
+mnist_state.json
+mnist.zip
+
+# Backup & misc
+*.swp
+*.swo
+*~
