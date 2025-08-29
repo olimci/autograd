@@ -55,7 +55,7 @@ func (s Sequential) SetState(m map[string]*tensor.Tensor[float32]) {
         tail := strings.Join(parts[1:], ".")
 
         if states[head] == nil {
-            continue
+            states[head] = make(map[string]*tensor.Tensor[float32])
         }
 
         states[head][tail] = v
